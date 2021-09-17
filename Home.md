@@ -6,6 +6,9 @@ El proyecto CRONOS en una herramienta didáctica que ayudara a los estudiantes d
 
 ## Autores
 *Daniel Diez Acevedo
+
 *Susana Prisco Pérez
+
 *Ligia Fernanda Loaiza
+
 *Thomas Sánchez Correa
