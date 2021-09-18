@@ -18,7 +18,7 @@ Desarrollar una aplicación didáctica para el aprendizaje y evaluación de comp
 
 -Evolucionar la aplicación didáctica para un mejor funcionamiento.
 
-## Alcance
+# Alcance
 La herramienta didáctica cronos estará enfocada en el tema de mitología griega y consiste en tres niveles los cuales ayudarán a los estudiantes a reforzar conocimientos sobre el tema.
 
 se tendrá un log-in opcional en el cual se podrá ingresar un usuario, una contraseña y un correo electrónico, la pantalla de inicio contará con tres botones jugar, instrucciones y créditos, en las instrucciones podremos encontrar recomendaciones y/o instrucciones de cómo manejar la aplicación didáctica, en créditos se encontrarán los nombres de las personas que estuvieron presentes en el desarrollo de la aplicación didáctica como docentes y alumnos y el botón de juego que al oprimirlo nos dirigirá a un texto en el que obtendremos la información necesaria para responder las preguntas de los 3 niveles, en la esquina inferior izquierda habrá un botón para pasar el nivel 1.
